@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: arm6_desc_pkg1
+    relative_path: urdf/axis6_gripper1.urdf
+  srdf:
+    relative_path: config/axis6_gripper1.srdf
+  package_settings:
+    author_name: Hawky1
+    author_email: 111@222.com
+    generated_timestamp: 1781760890
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

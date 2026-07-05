@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+
+<robot name="axis6_gripper1">
+
+  <!-- world 프레임에 base_link가 고정된 로봇팔 -->
+  <virtual_joint
+    name="virtual_joint"
+    type="fixed"
+    parent_frame="world"
+    child_link="base_link"/>
+
+  <!-- 6축 로봇팔 planning group -->
+  <group name="arm">
+    <chain base_link="base_link" tip_link="link6"/>
+  </group>
+
+  <!-- 그리퍼 planning group -->
+  <group name="gripper">
+    <link name="gripper_palm"/>
+    <link name="left_finger"/>
+    <link name="right_finger"/>
+    <joint name="left_finger_joint"/>
+  </group>
+
+  <!-- 팔 + 그리퍼 통합 group -->
+  <group name="arm_with_gripper">
+    <group name="arm"/>
+    <group name="gripper"/>
+  </group>
+
+  <!-- arm 기본 자세 -->
+  <group_state name="home" group="arm">
+    <joint name="joint1" value="0.0"/>
+    <joint name="joint2" value="0.0"/>
+    <joint name="joint3" value="0.0"/>
+    <joint name="joint4" value="0.0"/>
+    <joint name="joint5" value="0.0"/>
+    <joint name="joint6" value="0.0"/>
+  </group_state>
+
+  <group_state name="ready" group="arm">
+    <joint name="joint1" value="0.0"/>
+    <joint name="joint2" value="-0.6"/>
+    <joint name="joint3" value="1.0"/>
+    <joint name="joint4" value="0.0"/>
+    <joint name="joint5" value="0.7"/>
+    <joint name="joint6" value="0.0"/>
+  </group_state>
+
+  <group_state name="folded" group="arm">
+    <joint name="joint1" value="0.0"/>
+    <joint name="joint2" value="1.2"/>
+    <joint name="joint3" value="-1.2"/>
+    <joint name="joint4" value="0.0"/>
+    <joint name="joint5" value="0.8"/>
+    <joint name="joint6" value="0.0"/>
+  </group_state>
+
+  <!-- gripper 기본 자세 -->
+  <group_state name="open" group="gripper">
+    <joint name="left_finger_joint" value="0.04"/>
+  </group_state>
+
+  <group_state name="closed" group="gripper">
+    <joint name="left_finger_joint" value="0.0"/>
+  </group_state>
+
+  <!-- end-effector 지정 -->
+  <end_effector
+    name="gripper_eef"
+    parent_link="link6"
+    group="gripper"
+    parent_group="arm"/>
+
+  <!-- 인접 링크 충돌 검사 제외 -->
+  <disable_collisions link1="base_link" link2="link1" reason="Adjacent"/>
+  <disable_collisions link1="link1" link2="link2" reason="Adjacent"/>
+  <disable_collisions link1="link2" link2="link3" reason="Adjacent"/>
+  <disable_collisions link1="link3" link2="link4" reason="Adjacent"/>
+  <disable_collisions link1="link4" link2="link5" reason="Adjacent"/>
+  <disable_collisions link1="link5" link2="link6" reason="Adjacent"/>
+
+  <disable_collisions link1="link6" link2="gripper_palm" reason="Adjacent"/>
+  <disable_collisions link1="gripper_palm" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="gripper_palm" link2="right_finger" reason="Adjacent"/>
+  <disable_collisions link1="left_finger" link2="right_finger" reason="Default"/>
+
+</robot>

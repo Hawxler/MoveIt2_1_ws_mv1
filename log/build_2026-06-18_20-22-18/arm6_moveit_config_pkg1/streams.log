@@ -1,0 +1,40 @@
+[0.014s] Invoking command in '/home/hawx/ws_mv1/build/arm6_moveit_config_pkg1': CMAKE_PREFIX_PATH=/home/hawx/ws_mv1/install/arm6_desc_pkg1:/home/hawx/ws_mv1/install/arm6_moveit_config_pkg1:/home/hawx/ws101/install/interface_pkg1:/home/hawx/ws999/install/any_pkg1_interfaces:/home/hawx/ws101/install/tf_pkg1:/home/hawx/ws101/install/ros101:/home/hawx/ws101/install/r1_desc_pkg1:/home/hawx/ws101/install/qz_pkg1:/home/hawx/ws101/install/pid_pkg1:/home/hawx/ws101/install/launcher_pkg1:/home/hawx/ws101/install/gz_pkg1:/home/hawx/ws101/install/cv_pkg1:/home/hawx/ws999/install/any_pkg1:/opt/ros/humble /usr/bin/cmake --build /home/hawx/ws_mv1/build/arm6_moveit_config_pkg1 -- -j32 -l32
+[0.042s] Invoked command in '/home/hawx/ws_mv1/build/arm6_moveit_config_pkg1' returned '0': CMAKE_PREFIX_PATH=/home/hawx/ws_mv1/install/arm6_desc_pkg1:/home/hawx/ws_mv1/install/arm6_moveit_config_pkg1:/home/hawx/ws101/install/interface_pkg1:/home/hawx/ws999/install/any_pkg1_interfaces:/home/hawx/ws101/install/tf_pkg1:/home/hawx/ws101/install/ros101:/home/hawx/ws101/install/r1_desc_pkg1:/home/hawx/ws101/install/qz_pkg1:/home/hawx/ws101/install/pid_pkg1:/home/hawx/ws101/install/launcher_pkg1:/home/hawx/ws101/install/gz_pkg1:/home/hawx/ws101/install/cv_pkg1:/home/hawx/ws999/install/any_pkg1:/opt/ros/humble /usr/bin/cmake --build /home/hawx/ws_mv1/build/arm6_moveit_config_pkg1 -- -j32 -l32
+[0.043s] Invoking command in '/home/hawx/ws_mv1/build/arm6_moveit_config_pkg1': CMAKE_PREFIX_PATH=/home/hawx/ws_mv1/install/arm6_desc_pkg1:/home/hawx/ws_mv1/install/arm6_moveit_config_pkg1:/home/hawx/ws101/install/interface_pkg1:/home/hawx/ws999/install/any_pkg1_interfaces:/home/hawx/ws101/install/tf_pkg1:/home/hawx/ws101/install/ros101:/home/hawx/ws101/install/r1_desc_pkg1:/home/hawx/ws101/install/qz_pkg1:/home/hawx/ws101/install/pid_pkg1:/home/hawx/ws101/install/launcher_pkg1:/home/hawx/ws101/install/gz_pkg1:/home/hawx/ws101/install/cv_pkg1:/home/hawx/ws999/install/any_pkg1:/opt/ros/humble /usr/bin/cmake --install /home/hawx/ws_mv1/build/arm6_moveit_config_pkg1
+[0.049s] -- Install configuration: ""
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/ament_index/resource_index/package_run_dependencies/arm6_moveit_config_pkg1
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/ament_index/resource_index/parent_prefix_path/arm6_moveit_config_pkg1
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/environment/ament_prefix_path.sh
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/environment/ament_prefix_path.dsv
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/environment/path.sh
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/environment/path.dsv
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/local_setup.bash
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/local_setup.sh
+[0.049s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/local_setup.zsh
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/local_setup.dsv
+[0.050s] -- Installing: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/package.dsv
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/ament_index/resource_index/packages/arm6_moveit_config_pkg1
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/cmake/arm6_moveit_config_pkg1Config.cmake
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/cmake/arm6_moveit_config_pkg1Config-version.cmake
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/package.xml
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/spawn_controllers.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/static_virtual_joint_tfs.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/rsp.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/moveit_rviz.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/warehouse_db.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/move_group.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/setup_assistant.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/launch/demo.launch.py
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/axis6_gripper1.urdf.xacro
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/kinematics.yaml
+[0.050s] -- Installing: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/joint_limits.yaml
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/initial_positions.yaml
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/axis6_gripper1.ros2_control.xacro
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/moveit.rviz
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/ros2_controllers.yaml
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/axis6_gripper1.srdf
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/config/pilz_cartesian_limits.yaml
+[0.050s] -- Up-to-date: /home/hawx/ws_mv1/install/arm6_moveit_config_pkg1/share/arm6_moveit_config_pkg1/.setup_assistant
+[0.052s] Invoked command in '/home/hawx/ws_mv1/build/arm6_moveit_config_pkg1' returned '0': CMAKE_PREFIX_PATH=/home/hawx/ws_mv1/install/arm6_desc_pkg1:/home/hawx/ws_mv1/install/arm6_moveit_config_pkg1:/home/hawx/ws101/install/interface_pkg1:/home/hawx/ws999/install/any_pkg1_interfaces:/home/hawx/ws101/install/tf_pkg1:/home/hawx/ws101/install/ros101:/home/hawx/ws101/install/r1_desc_pkg1:/home/hawx/ws101/install/qz_pkg1:/home/hawx/ws101/install/pid_pkg1:/home/hawx/ws101/install/launcher_pkg1:/home/hawx/ws101/install/gz_pkg1:/home/hawx/ws101/install/cv_pkg1:/home/hawx/ws999/install/any_pkg1:/opt/ros/humble /usr/bin/cmake --install /home/hawx/ws_mv1/build/arm6_moveit_config_pkg1
