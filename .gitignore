@@ -1,8 +1,8 @@
 cat > .gitignore << 'EOF'
-# Python virtual environment
-myenv/
-venv/
-.env/
+# ROS2 / colcon build outputs
+build/
+install/
+log/
 
 # Python cache
 __pycache__/
@@ -10,13 +10,15 @@ __pycache__/
 *.pyo
 *.pyd
 
-# VSCode local settings
+# Python virtual environments
+myenv/
+venv/
+.env/
+
+# VSCode
 .vscode/
 
 # OS files
 .DS_Store
 Thumbs.db
-
-# Jupyter
-.ipynb_checkpoints/
 EOF
